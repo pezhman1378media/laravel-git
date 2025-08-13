@@ -1,6 +1,7 @@
 <?php
 
 use app\user;
+use App\post;
 use Illuminate\Support\Facades\Route;
 use Illuminate\Http\Request;
 /*
@@ -244,7 +245,7 @@ route::get('file',function(){
 
 return storage::disk('files')->download('/hero.jpg');
 });
-*/
+
 
 use Illuminate\Support\Facades\Auth;
 
@@ -280,7 +281,7 @@ $id = Auth::id();
 		}else{
 			return redirect()->to('home');
 		}
-*/
+
 //$email = 'pezhman1378media@gmail.com';
 //$password = '1234567';
 //$auth = Auth::attempt(['email'=>$email,'password'=>$password]);
@@ -302,3 +303,17 @@ $user = \App\User::find(21);
 	
 	echo "Hello Admin Page";
 })->middleware('isAdmin:نویسنده');
+*////dsffsdsfsf
+/
+<h1>asdas</h1>
+route::prefix('fa')->group(function(){
+	App::setlocale('fa');
+	/*$locale = App::getlocale();
+	if (App::isLocale('fa')){
+		dd('زبان فارسی شد');
+	}
+	*/
+	route::get('message',function(){
+	return view ('message');
+});
+});
