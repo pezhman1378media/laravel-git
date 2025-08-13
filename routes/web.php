@@ -304,8 +304,7 @@ $user = \App\User::find(21);
 	echo "Hello Admin Page";
 })->middleware('isAdmin:نویسنده');
 *////dsffsdsfsf
-/
-<h1>asdas</h1>
+//ewrwe
 route::prefix('fa')->group(function(){
 	App::setlocale('fa');
 	/*$locale = App::getlocale();
