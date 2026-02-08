@@ -14,8 +14,8 @@ use Illuminate\Http\Request;
 | contains the "web" middleware group. Now create something great!
 |
 */
-
 /*
+
 Route::get('/contact', function () {
     return "094399303";
 });
@@ -70,7 +70,7 @@ route::get('u/{id}/p',function($id) {
         echo $post->title;
         echo "</br>";
     }
-    */
+*/
 /*    route::get('page/{id}/roles',function($id) {
     $user = \App\User::find($id);
     foreach ($user->roles as $role) {
